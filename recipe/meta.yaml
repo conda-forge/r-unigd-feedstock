@@ -76,6 +76,7 @@ about:
 
 extra:
   recipe-maintainers:
+    - nx10
     - conda-forge/r
 
 # Package: unigd
